@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Local / per-machine (kept out of git)
+.claude/settings.local.json
+app/google-services.json
+/.idea/*
+!/.idea/.gitignore

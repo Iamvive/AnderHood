@@ -1,0 +1,97 @@
+{
+  ".claude/settings.local.json": {
+    "mtime": 1781411983.9551556,
+    "ast_hash": "6d1983aee7b1ba52ceefe1dbd46e1f7d",
+    "semantic_hash": "6d1983aee7b1ba52ceefe1dbd46e1f7d"
+  },
+  "app/build.gradle.kts": {
+    "mtime": 1780933975.1933002,
+    "ast_hash": "5e9ee0b7b8ec057245d62cb60ea26bdb",
+    "semantic_hash": "5e9ee0b7b8ec057245d62cb60ea26bdb"
+  },
+  "app/google-services.json": {
+    "mtime": 1780933522.5932922,
+    "ast_hash": "9a1c5a70314c6aa43949ad49325fb6a6",
+    "semantic_hash": "9a1c5a70314c6aa43949ad49325fb6a6"
+  },
+  "app/src/androidTest/java/com/anderhood/ExampleInstrumentedTest.kt": {
+    "mtime": 1780892652.1533444,
+    "ast_hash": "bd0d0e7dd02b662f97726d1f5b9419ea",
+    "semantic_hash": "bd0d0e7dd02b662f97726d1f5b9419ea"
+  },
+  "app/src/main/java/com/anderhood/AnderHoodActivity.kt": {
+    "mtime": 1780892633.8306158,
+    "ast_hash": "ad03da7eb2c01234dcf705109038b53b",
+    "semantic_hash": "ad03da7eb2c01234dcf705109038b53b"
+  },
+  "app/src/main/java/com/anderhood/AnderHoodApplication.kt": {
+    "mtime": 1780892618.6369963,
+    "ast_hash": "9b5c287f8443410ffc2c7df2a77e1625",
+    "semantic_hash": "9b5c287f8443410ffc2c7df2a77e1625"
+  },
+  "app/src/main/java/com/anderhood/data/model/Product.kt": {
+    "mtime": 1780892652.1565382,
+    "ast_hash": "981c52a929b53b2e5845fd322ef0d4c0",
+    "semantic_hash": "981c52a929b53b2e5845fd322ef0d4c0"
+  },
+  "app/src/main/java/com/anderhood/data/remote/ApiService.kt": {
+    "mtime": 1780892652.1570356,
+    "ast_hash": "8a8064070cad89b0418d38c8744750e3",
+    "semantic_hash": "8a8064070cad89b0418d38c8744750e3"
+  },
+  "app/src/main/java/com/anderhood/data/repository/ProductRepository.kt": {
+    "mtime": 1780892652.156098,
+    "ast_hash": "125762c075e65f7ef78957299afd45d2",
+    "semantic_hash": "125762c075e65f7ef78957299afd45d2"
+  },
+  "app/src/main/java/com/anderhood/di/NetworkModule.kt": {
+    "mtime": 1780892652.1544187,
+    "ast_hash": "27c4a12fc1cc3bb14f374817ce6f96e0",
+    "semantic_hash": "27c4a12fc1cc3bb14f374817ce6f96e0"
+  },
+  "app/src/main/java/com/anderhood/presentation/products/ProductListScreen.kt": {
+    "mtime": 1780892652.1575873,
+    "ast_hash": "f55f45de7275d1c819a0973218c80a2f",
+    "semantic_hash": "f55f45de7275d1c819a0973218c80a2f"
+  },
+  "app/src/main/java/com/anderhood/presentation/products/ProductViewModel.kt": {
+    "mtime": 1780892652.1578827,
+    "ast_hash": "d280f7aed15ddde3d1c8edf08a58de24",
+    "semantic_hash": "d280f7aed15ddde3d1c8edf08a58de24"
+  },
+  "app/src/main/java/com/anderhood/ui/theme/Color.kt": {
+    "mtime": 1780892652.1541717,
+    "ast_hash": "7ea10920f0f9c2739256b0485c9519e2",
+    "semantic_hash": "7ea10920f0f9c2739256b0485c9519e2"
+  },
+  "app/src/main/java/com/anderhood/ui/theme/Theme.kt": {
+    "mtime": 1780892652.1542573,
+    "ast_hash": "6436708cc43c61a3f11c37ae6779ab70",
+    "semantic_hash": "6436708cc43c61a3f11c37ae6779ab70"
+  },
+  "app/src/main/java/com/anderhood/ui/theme/Type.kt": {
+    "mtime": 1780892652.15433,
+    "ast_hash": "14f8dc0f4f8457bc1d2b40a908d4ad76",
+    "semantic_hash": "14f8dc0f4f8457bc1d2b40a908d4ad76"
+  },
+  "app/src/test/java/com/anderhood/ExampleUnitTest.kt": {
+    "mtime": 1780892652.1535308,
+    "ast_hash": "8b4fe3150ec24198a779566d75c922a3",
+    "semantic_hash": "8b4fe3150ec24198a779566d75c922a3"
+  },
+  "build.gradle.kts": {
+    "mtime": 1780933990.9534667,
+    "ast_hash": "9ce2e6610092511d8241436dbb90cf6b",
+    "semantic_hash": "9ce2e6610092511d8241436dbb90cf6b"
+  },
+  "gradlew": {
+    "mtime": 1772956059.0,
+    "ast_hash": "02c16663c6f0aa37f98d94d698c22b8c",
+    "semantic_hash": "02c16663c6f0aa37f98d94d698c22b8c"
+  },
+  "settings.gradle.kts": {
+    "mtime": 1780892591.0072188,
+    "ast_hash": "4a261ce9a631d3df9494ab9860739537",
+    "semantic_hash": "4a261ce9a631d3df9494ab9860739537"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "communities": {
+    "0": [
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_error",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_loading",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productuistate",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel_fetchinitialproducts",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel_loadnextpage",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel_sortproducts",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel_updatesortorder",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_sortorder",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_sortorder_none",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_sortorder_rating_asc",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_sortorder_rating_desc",
+      "app_src_main_java_com_anderhood_presentation_products_productviewmodel_success",
+      "job",
+      "stateflow",
+      "viewmodel"
+    ],
+    "1": [
+      "app_src_main_java_com_anderhood_data_model_product",
+      "app_src_main_java_com_anderhood_data_model_product_dimensions",
+      "app_src_main_java_com_anderhood_data_model_product_meta",
+      "app_src_main_java_com_anderhood_data_model_product_product",
+      "app_src_main_java_com_anderhood_data_model_product_productresponse",
+      "app_src_main_java_com_anderhood_data_model_product_review",
+      "app_src_main_java_com_anderhood_data_remote_apiservice",
+      "app_src_main_java_com_anderhood_data_remote_apiservice_apiservice",
+      "app_src_main_java_com_anderhood_data_remote_apiservice_apiservice_getproducts",
+      "app_src_main_java_com_anderhood_data_repository_productrepository",
+      "app_src_main_java_com_anderhood_data_repository_productrepository_productrepository",
+      "app_src_main_java_com_anderhood_data_repository_productrepository_productrepository_getproducts",
+      "result"
+    ],
+    "2": [
+      "app_src_main_java_com_anderhood_anderhoodactivity",
+      "app_src_main_java_com_anderhood_anderhoodactivity_anderhoodactivity",
+      "app_src_main_java_com_anderhood_anderhoodactivity_anderhoodactivity_oncreate",
+      "app_src_main_java_com_anderhood_anderhoodactivity_greetingpreview",
+      "app_src_main_java_com_anderhood_presentation_products_productlistscreen",
+      "app_src_main_java_com_anderhood_presentation_products_productlistscreen_productitem",
+      "app_src_main_java_com_anderhood_presentation_products_productlistscreen_productlistscreen",
+      "app_src_main_java_com_anderhood_ui_theme_theme",
+      "app_src_main_java_com_anderhood_ui_theme_theme_anderhoodtheme",
+      "bundle",
+      "componentactivity"
+    ],
+    "3": [
+      "app_src_main_java_com_anderhood_di_networkmodule",
+      "app_src_main_java_com_anderhood_di_networkmodule_networkmodule",
+      "app_src_main_java_com_anderhood_di_networkmodule_networkmodule_provideapiservice",
+      "app_src_main_java_com_anderhood_di_networkmodule_networkmodule_providejson",
+      "app_src_main_java_com_anderhood_di_networkmodule_networkmodule_provideokhttpclient",
+      "app_src_main_java_com_anderhood_di_networkmodule_networkmodule_provideretrofit",
+      "context",
+      "json",
+      "okhttpclient",
+      "retrofit"
+    ],
+    "4": [
+      "gradlew",
+      "gradlew__entry",
+      "gradlew_die",
+      "gradlew_save",
+      "gradlew_warn"
+    ],
+    "5": [
+      "app_src_androidtest_java_com_anderhood_exampleinstrumentedtest",
+      "app_src_androidtest_java_com_anderhood_exampleinstrumentedtest_exampleinstrumentedtest",
+      "app_src_androidtest_java_com_anderhood_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext"
+    ],
+    "6": [
+      "app_src_main_java_com_anderhood_anderhoodapplication",
+      "app_src_main_java_com_anderhood_anderhoodapplication_anderhoodapplication",
+      "application"
+    ],
+    "7": [
+      "app_src_test_java_com_anderhood_exampleunittest",
+      "app_src_test_java_com_anderhood_exampleunittest_exampleunittest",
+      "app_src_test_java_com_anderhood_exampleunittest_exampleunittest_addition_iscorrect"
+    ],
+    "8": [
+      "app_build_gradle"
+    ],
+    "9": [
+      "app_src_main_java_com_anderhood_ui_theme_color"
+    ],
+    "10": [
+      "app_src_main_java_com_anderhood_ui_theme_type"
+    ],
+    "11": [
+      "build_gradle"
+    ],
+    "12": [
+      "settings_gradle"
+    ]
+  },
+  "cohesion": {
+    "0": 0.19852941176470587,
+    "1": 0.15384615384615385,
+    "2": 0.21818181818181817,
+    "3": 0.26666666666666666,
+    "4": 0.6,
+    "5": 0.6666666666666666,
+    "6": 0.6666666666666666,
+    "7": 0.6666666666666666,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0
+  },
+  "gods": [
+    {
+      "id": "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productviewmodel",
+      "label": "ProductViewModel",
+      "degree": 10
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_presentation_products_productviewmodel_sortorder",
+      "label": "SortOrder",
+      "degree": 6
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_di_networkmodule_networkmodule",
+      "label": "NetworkModule",
+      "degree": 5
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_presentation_products_productviewmodel_productuistate",
+      "label": "ProductUiState",
+      "degree": 5
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_presentation_products_productlistscreen_productlistscreen",
+      "label": "ProductListScreen()",
+      "degree": 4
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_presentation_products_productviewmodel_success",
+      "label": "Success",
+      "degree": 4
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_anderhoodactivity_anderhoodactivity",
+      "label": "AnderHoodActivity",
+      "degree": 3
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_data_model_product_productresponse",
+      "label": "ProductResponse",
+      "degree": 3
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_data_model_product_product",
+      "label": "Product",
+      "degree": 3
+    },
+    {
+      "id": "app_src_main_java_com_anderhood_data_remote_apiservice_apiservice",
+      "label": "ApiService",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "GreetingPreview()",
+      "target": "AnderHoodTheme()",
+      "source_files": [
+        "app/src/main/java/com/anderhood/AnderHoodActivity.kt",
+        "app/src/main/java/com/anderhood/ui/theme/Theme.kt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "ProductItem()",
+      "target": "Product",
+      "source_files": [
+        "app/src/main/java/com/anderhood/presentation/products/ProductListScreen.kt",
+        "app/src/main/java/com/anderhood/data/model/Product.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "ProductListScreen()",
+      "target": "ProductViewModel",
+      "source_files": [
+        "app/src/main/java/com/anderhood/presentation/products/ProductListScreen.kt",
+        "app/src/main/java/com/anderhood/presentation/products/ProductViewModel.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Product` connect `Product Data Repository` to `Product State Management`, `UI Screens and Themes`?",
+      "why": "High betweenness centrality (0.266) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `ApiService` connect `Product Data Repository` to `NetworkModule`?",
+      "why": "High betweenness centrality (0.187) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Dimensions`, `Review`, `Meta` to the rest of the system?",
+      "why": "6 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}
